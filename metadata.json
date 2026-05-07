@@ -1,0 +1,6 @@
+{
+  "name": "PortTunnel Web Dashboard",
+  "description": "Network monitoring and threat detection dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
